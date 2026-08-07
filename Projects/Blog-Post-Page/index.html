@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Journey Learning HTML - Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <h1>DevBlog</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Articles</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container layout">
+        <main class="content">
+            <article>
+                <header class="article-header">
+                    <h2>My Journey Learning HTML</h2>
+                    <p class="meta">Published on <time datetime="2026-08-07">August 7, 2026</time> by <strong>Veera</strong></p>
+                </header>
+                
+                <figure class="featured-image">
+                    <img src="https://via.placeholder.com/800x400" alt="A person typing on a laptop with code on the screen">
+                    <figcaption>Writing my first lines of HTML code.</figcaption>
+                </figure>
+
+                <div class="article-body">
+                    <p>When I first started my journey into web development, the term <em>"HTML"</em> sounded intimidating. HyperText Markup Language? It sounded like something only computer scientists could understand.</p>
+                    
+                    <p>However, once I started working through the exercises on <strong>Roadmap.sh</strong>, everything began to click.</p>
+                    
+                    <h3>The Power of Semantic Markup</h3>
+                    <p>One of the biggest 'aha' moments was learning about semantic HTML. Instead of using <code>&lt;div&gt;</code> tags for absolutely everything, I learned to use:</p>
+                    <ul>
+                        <li><code>&lt;header&gt;</code> and <code>&lt;footer&gt;</code></li>
+                        <li><code>&lt;main&gt;</code> and <code>&lt;article&gt;</code></li>
+                        <li><code>&lt;section&gt;</code> and <code>&lt;aside&gt;</code></li>
+                    </ul>
+                    
+                    <blockquote>
+                        <p>"Semantic HTML gives meaning to your web pages, making them accessible to screen readers and understandable by search engines."</p>
+                    </blockquote>
+                    
+                    <p>Understanding this completely shifted how I view the skeleton of a website. It's not just about what it looks like on the screen; it's about what the data actually represents.</p>
+                    
+                    <h3>What's Next?</h3>
+                    <p>Now that I've built a solid foundation in HTML, my next goal is to dive deeper into CSS. I want to make these plain black-and-white pages look vibrant and professional. Eventually, I'll be moving on to JavaScript to add interactivity!</p>
+                </div>
+            </article>
+        </main>
+
+        <aside class="sidebar">
+            <div class="widget">
+                <h3>About the Author</h3>
+                <img src="https://via.placeholder.com/100" alt="Author avatar" class="avatar">
+                <p>Hi, I'm Veera! A Full Stack Developer passionate about learning in public and building cool things.</p>
+            </div>
+            
+            <div class="widget">
+                <h3>Related Articles</h3>
+                <ul>
+                    <li><a href="#">Getting Started with CSS</a></li>
+                    <li><a href="#">Why Accessibility Matters</a></li>
+                    <li><a href="#">Understanding the DOM</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 DevBlog. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
