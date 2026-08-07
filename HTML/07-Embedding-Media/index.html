@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embedding Media</title>
+</head>
+<body>
+
+    <h1>Embedding Media in HTML</h1>
+
+    <!-- Images -->
+    <h2>Images (img)</h2>
+    <!-- The 'src' attribute points to the image path/URL -->
+    <!-- The 'alt' attribute provides alternative text if the image fails to load (good for accessibility and SEO) -->
+    <img src="https://via.placeholder.com/150" alt="A simple placeholder image" width="150" height="150">
+
+    <hr>
+
+    <!-- Figure and Figcaption -->
+    <h2>Figure and Figcaption</h2>
+    <p>Using <code>figure</code> is a semantic way to wrap an image along with its caption (<code>figcaption</code>).</p>
+    <figure>
+        <img src="https://via.placeholder.com/200" alt="Another placeholder image">
+        <figcaption>Fig. 1 - A beautiful grey placeholder box.</figcaption>
+    </figure>
+
+    <hr>
+
+    <!-- Audio -->
+    <h2>Audio</h2>
+    <p>The <code>audio</code> tag is used to embed sound content. The <code>controls</code> attribute adds play, pause, and volume controls.</p>
+    <audio controls>
+        <!-- Provide multiple sources for browser compatibility -->
+        <!-- <source src="audio.mp3" type="audio/mpeg"> -->
+        <!-- <source src="audio.ogg" type="audio/ogg"> -->
+        Your browser does not support the audio element.
+    </audio>
+
+    <hr>
+
+    <!-- Video -->
+    <h2>Video</h2>
+    <p>Similar to audio, the <code>video</code> tag is used to embed video content.</p>
+    <video width="320" height="240" controls>
+        <!-- <source src="movie.mp4" type="video/mp4"> -->
+        <!-- <source src="movie.ogg" type="video/ogg"> -->
+        Your browser does not support the video tag.
+    </video>
+
+    <hr>
+
+    <!-- Iframes -->
+    <h2>Iframes (Inline Frame)</h2>
+    <p>An <code>iframe</code> is used to embed another HTML page or external content (like a YouTube video or Google Map) into the current document.</p>
+    <iframe src="https://example.com" width="400" height="300" title="Example Website iframe"></iframe>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists</title>
+</head>
+<body>
+
+    <h1>Working with Lists in HTML</h1>
+
+    <!-- Unordered Lists -->
+    <h2>Unordered Lists (ul)</h2>
+    <p>Used when the order of the items does not matter. Browsers usually render these with bullet points.</p>
+    <ul>
+        <li>Apples</li>
+        <li>Bananas</li>
+        <li>Cherries</li>
+    </ul>
+
+    <hr>
+
+    <!-- Ordered Lists -->
+    <h2>Ordered Lists (ol)</h2>
+    <p>Used when the sequence of items is important. Browsers render these with numbers by default.</p>
+    <ol>
+        <li>Wake up</li>
+        <li>Brush teeth</li>
+        <li>Have breakfast</li>
+    </ol>
+    
+    <!-- You can change the numbering type using the 'type' attribute -->
+    <ol type="A">
+        <li>First item</li>
+        <li>Second item</li>
+    </ol>
+
+    <hr>
+
+    <!-- Definition Lists -->
+    <h2>Definition Lists (dl)</h2>
+    <p>Used to present a list of terms alongside their descriptions.</p>
+    <!-- dl defines the list, dt defines the term, dd defines the description -->
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language - The standard language for creating web pages.</dd>
+        
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets - Used for styling the visual presentation of web pages.</dd>
+    </dl>
+
+    <hr>
+
+    <!-- Nested Lists -->
+    <h2>Nested Lists</h2>
+    <p>You can put lists inside of other lists!</p>
+    <ul>
+        <li>Frontend Development
+            <!-- Nested ordered list inside an unordered list item -->
+            <ol>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ol>
+        </li>
+        <li>Backend Development
+            <ul>
+                <li>Node.js</li>
+                <li>Python</li>
+            </ul>
+        </li>
+    </ul>
+
+</body>
+</html>

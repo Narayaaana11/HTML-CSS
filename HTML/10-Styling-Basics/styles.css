@@ -1,0 +1,13 @@
+/* styles.css */
+
+/* This is an external stylesheet. 
+   It's the cleanest way to style a website because it keeps 
+   the design separate from the structure (HTML). */
+
+.external-style {
+    background-color: lightgreen;
+    border: 2px dashed darkgreen;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}

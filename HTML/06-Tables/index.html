@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tables</title>
+    <!-- Basic styling just to make the table borders visible -->
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Working with Tables</h1>
+    <p>Tables are used to display data in a grid (rows and columns).</p>
+
+    <!-- table: The wrapper for the entire table structure -->
+    <table>
+        <!-- caption: Optional title for the table -->
+        <caption>Monthly Savings Plan</caption>
+        
+        <!-- thead: Groups the header content -->
+        <thead>
+            <!-- tr: Table Row -->
+            <tr>
+                <!-- th: Table Header cell (typically bold and centered by default) -->
+                <th>Month</th>
+                <th>Savings</th>
+            </tr>
+        </thead>
+        
+        <!-- tbody: Groups the body/main content -->
+        <tbody>
+            <tr>
+                <!-- td: Table Data cell -->
+                <td>January</td>
+                <td>$100</td>
+            </tr>
+            <tr>
+                <td>February</td>
+                <td>$150</td>
+            </tr>
+            <tr>
+                <td>March</td>
+                <td>$200</td>
+            </tr>
+        </tbody>
+        
+        <!-- tfoot: Groups the footer content (e.g., for totals) -->
+        <tfoot>
+            <tr>
+                <!-- colspan: Merges multiple columns together -->
+                <td style="font-weight: bold; text-align: right;">Total:</td>
+                <td style="font-weight: bold;">$450</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>

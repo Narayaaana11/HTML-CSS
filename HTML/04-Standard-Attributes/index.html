@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Standard Attributes</title>
+
+    <!-- Internal CSS to demonstrate 'class' and 'id' usage -->
+    <style>
+        .highlight {
+            background-color: yellow;
+            font-weight: bold;
+        }
+        
+        #unique-element {
+            color: white;
+            background-color: darkblue;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Standard Global Attributes</h1>
+    <p>Global attributes can be applied to almost any HTML element.</p>
+
+    <!-- id attribute -->
+    <h2>The `id` Attribute</h2>
+    <p>The <code>id</code> attribute specifies a unique ID for an HTML element. It must be unique within the entire document.</p>
+    <div id="unique-element">
+        This div has the id "unique-element". It is styled specifically using this unique ID in the CSS section.
+    </div>
+
+    <hr>
+
+    <!-- class attribute -->
+    <h2>The `class` Attribute</h2>
+    <p>The <code>class</code> attribute specifies one or more class names for an element. Multiple elements can share the same class.</p>
+    <p class="highlight">This paragraph has the class "highlight".</p>
+    <p>This paragraph does not have the class.</p>
+    <p class="highlight">This paragraph also shares the class "highlight".</p>
+
+    <hr>
+
+    <!-- style attribute -->
+    <h2>The `style` Attribute</h2>
+    <p>The <code>style</code> attribute contains inline CSS declarations to apply styling directly to that specific element.</p>
+    <p style="color: red; font-size: 20px; border: 1px solid red; padding: 5px;">
+        This text is styled directly using the style attribute.
+    </p>
+
+    <hr>
+
+    <!-- data-* attributes -->
+    <h2>Data Attributes (`data-*`)</h2>
+    <p>The <code>data-*</code> attributes allow you to store custom data privately to the page or application (often used with JavaScript).</p>
+    <ul>
+        <li data-animal-type="bird" data-id="1">Owl</li>
+        <li data-animal-type="fish" data-id="2">Salmon</li>
+        <li data-animal-type="mammal" data-id="3">Bear</li>
+    </ul>
+    <p><em>(These attributes are invisible on the webpage, but developers can read them in the code!)</em></p>
+
+</body>
+</html>

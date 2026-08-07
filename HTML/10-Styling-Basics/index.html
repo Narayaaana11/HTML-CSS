@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling Basics</title>
+
+    <!-- 2. Internal CSS -->
+    <!-- Internal CSS is defined in the <head> using the <style> tag. It applies to this entire page. -->
+    <style>
+        .internal-style {
+            background-color: lightblue;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+
+    <!-- 3. External CSS -->
+    <!-- External CSS is linked using the <link> tag. It is the best practice for styling multiple pages. -->
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+    <h1>Styling HTML</h1>
+    <p>There are three ways to insert CSS into an HTML document.</p>
+
+    <!-- 1. Inline CSS -->
+    <!-- Inline CSS is applied directly to the element using the 'style' attribute. -->
+    <!-- It has the highest priority but is generally avoided because it mixes content with presentation. -->
+    <div style="background-color: lightcoral; color: white; padding: 15px;">
+        <h2>1. Inline CSS</h2>
+        <p>This div uses inline CSS directly on the HTML tag.</p>
+    </div>
+
+    <hr>
+
+    <!-- Internal CSS Example -->
+    <div class="internal-style">
+        <h2>2. Internal CSS</h2>
+        <p>This div is styled using internal CSS defined in the <code>&lt;head&gt;</code> of this document.</p>
+    </div>
+
+    <hr>
+
+    <!-- External CSS Example -->
+    <div class="external-style">
+        <h2>3. External CSS</h2>
+        <p>This div is styled using an external stylesheet (<code>styles.css</code>).</p>
+    </div>
+
+</body>
+</html>

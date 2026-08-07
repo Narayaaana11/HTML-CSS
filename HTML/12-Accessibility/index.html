@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Accessibility (a11y)</title>
+</head>
+<body>
+
+    <header>
+        <h1>Web Accessibility</h1>
+        <p>Accessibility ensures that websites can be used by everyone, including people with disabilities (e.g., visual, auditory, motor, or cognitive impairments).</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>1. Semantic HTML is the Foundation</h2>
+            <p>Using correct HTML tags (like <code>&lt;button&gt;</code> instead of a clickable <code>&lt;div&gt;</code>, or <code>&lt;nav&gt;</code> instead of a <code>&lt;div class="nav"&gt;</code>) provides screen readers with the context they need automatically.</p>
+        </section>
+
+        <section>
+            <h2>2. Alt Text for Images</h2>
+            <!-- Meaningful images MUST have alt text describing what they show -->
+            <img src="https://via.placeholder.com/200" alt="A green checkmark icon indicating success">
+            
+            <!-- Decorative images should have an empty alt attribute so screen readers skip them -->
+            <img src="https://via.placeholder.com/200" alt="" aria-hidden="true">
+        </section>
+
+        <section>
+            <h2>3. Form Labels</h2>
+            <p>Every form input must have a clearly associated label so screen readers know what the input is for.</p>
+            <label for="newsletter">Subscribe to newsletter:</label>
+            <input type="email" id="newsletter" name="newsletter">
+        </section>
+
+        <section>
+            <h2>4. ARIA Attributes</h2>
+            <p>Accessible Rich Internet Applications (ARIA) attributes help when native HTML isn't enough to describe a complex custom component (like a custom dropdown).</p>
+            
+            <!-- aria-label provides a label for elements that don't have visible text (like an icon-only button) -->
+            <button aria-label="Close dialog">X</button>
+            
+            <!-- aria-expanded tells a screen reader if a dropdown is open or closed -->
+            <button aria-expanded="false" aria-controls="menu">Menu</button>
+            <ul id="menu" hidden>
+                <li>Item 1</li>
+                <li>Item 2</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>5. Keyboard Navigability</h2>
+            <p>Users should be able to navigate the entire site using only the Tab key. Interactive elements (links, buttons, inputs) are focusable by default.</p>
+            <a href="#">A focusable link</a><br>
+            <!-- tabindex="0" can make non-interactive elements focusable (use with caution) -->
+            <div tabindex="0" style="padding:10px; border:1px solid black; display:inline-block; margin-top:10px;">
+                I am a div, but you can Tab to me!
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

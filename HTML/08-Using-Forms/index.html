@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Using Forms</title>
+    <style>
+        /* A little bit of styling to make the form look neat */
+        body { font-family: sans-serif; margin: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; font-weight: bold; margin-bottom: 5px; }
+        input[type="text"], input[type="email"], input[type="password"] {
+            width: 100%; padding: 8px; box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>HTML Forms</h1>
+    <p>Forms are used to collect user input. The data is usually sent to a server for processing.</p>
+
+    <!-- The form tag wraps all input elements. -->
+    <!-- 'action' is the URL where the data goes, 'method' is how it's sent (GET or POST) -->
+    <form action="/submit-data" method="POST">
+        
+        <!-- Labels and Inputs -->
+        <h2>1. Labels and Basic Inputs</h2>
+        <div class="form-group">
+            <!-- The 'for' attribute in the label should match the 'id' of the input -->
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username">
+        </div>
+        
+        <div class="form-group">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password">
+        </div>
+
+        <div class="form-group">
+            <label>Gender:</label>
+            <!-- Radio buttons allow selecting only one option from a group (grouped by 'name') -->
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male" style="display:inline; font-weight:normal;">Male</label>
+            
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female" style="display:inline; font-weight:normal;">Female</label>
+        </div>
+
+        <hr>
+
+        <!-- File Uploads -->
+        <h2>2. File Uploads</h2>
+        <div class="form-group">
+            <label for="profilePic">Upload Profile Picture:</label>
+            <!-- type="file" creates a file selection field -->
+            <!-- To actually upload files, the form tag must have enctype="multipart/form-data" -->
+            <input type="file" id="profilePic" name="profilePic" accept="image/png, image/jpeg">
+        </div>
+
+        <hr>
+
+        <!-- Form Validation -->
+        <h2>3. Form Validation</h2>
+        <p>HTML5 provides built-in client-side validation without needing JavaScript.</p>
+        <div class="form-group">
+            <label for="email">Email (Required):</label>
+            <!-- 'required' makes the field mandatory -->
+            <!-- type="email" ensures the input is formatted like an email address -->
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+        </div>
+        
+        <div class="form-group">
+            <label for="age">Age (Min 18, Max 99):</label>
+            <!-- min and max restrict number inputs -->
+            <input type="number" id="age" name="age" min="18" max="99">
+        </div>
+
+        <hr>
+
+        <!-- Submit Button -->
+        <div class="form-group">
+            <button type="submit">Submit Form</button>
+        </div>
+
+    </form>
+
+    <hr>
+    
+    <!-- Limitations -->
+    <h2>4. Limitations of HTML Forms</h2>
+    <ul>
+        <li><strong>Security:</strong> Client-side validation (like the 'required' attribute) is great for user experience, but it can be easily bypassed by malicious users. You must <em>always</em> validate data on the backend server as well.</li>
+        <li><strong>Styling:</strong> Default form controls (like file upload buttons or dropdowns) look different on every browser and operating system, and can be notoriously difficult to style consistently with just CSS.</li>
+        <li><strong>Complex Logic:</strong> HTML alone cannot handle conditional logic (e.g., "If User selects 'Other', show a text box"). That requires JavaScript.</li>
+    </ul>
+
+</body>
+</html>
